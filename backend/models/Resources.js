@@ -1,0 +1,9 @@
+const mongoose = require("mongoose");
+
+const ResourceSchema = new mongoose.Schema({
+  name: String,
+  quantity: Number,
+  status: String
+});
+
+module.exports = mongoose.model("Resource", ResourceSchema);

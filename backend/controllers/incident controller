@@ -1,0 +1,19 @@
+const getIncidents = (req, res) => {
+  res.json([
+    {
+      type: "Flood",
+      severity: "Critical"
+    }
+  ]);
+};
+
+const createIncident = (req, res) => {
+  res.json({
+    message: "Incident Created"
+  });
+};
+
+module.exports = {
+  getIncidents,
+  createIncident
+};

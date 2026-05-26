@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AEGISNET</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h1>🚨 AEGISNET</h1>
+  <button onclick="triggerSOS()">SOS</button>
+</nav>
+
+<section class="hero">
+  <h2>AI Powered Emergency Response Platform</h2>
+  <p>Real-time disaster management and coordination system</p>
+</section>
+
+<section class="cards">
+    <div class="card">
+    <h3>Active Incidents</h3>
+    <p id="incidentCount">7</p>
+  </div>
+
+  <div class="card">
+    <h3>Responders</h3>
+    <p>24</p>
+  </div>
+
+  <div class="card">
+    <h3>Population Affected</h3>
+    <p>12,400</p>
+  </div>
+</section>
+
+<section class="map">
+  <h2>Live Map</h2>
+  <div class="map-box">
+    🌍 Disaster Heatmap Simulation
+  </div>
+</section>
+
+<section class="ai-panel">
+    <h2>AI Center</h2>
+  <button onclick="runAI()">Run AI Prediction</button>
+  <div id="aiResult"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
